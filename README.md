@@ -3,7 +3,7 @@
 
 A console-based number guessing game written in C for the FOCP-I mini project.
 
-**Author:** Yashika Sharma (26ecstu025)
+
 
 ## Description
 Number Quest is a console-based number guessing game written in C. The
